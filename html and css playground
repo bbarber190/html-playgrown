@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang ="en-US">
+  <head>
+	<!-- css can be done inline , internal and exteral-->
+	body {background-color:peach;}
+	p {color:green;}
+	h1{border:4px solid gold;}
+  </head>
+	
+   <body style="background-color:blue; text-align:left;">
+	<h1 style="font-size:400%; color:red;"> LEO DEVIL CHILD JR!!!!<h1>
+	<h1>practice makes perfect</h1>
+	<h2>Smaller</h2>
+	<h3>Smaller</h3>
+	<h4>Smaller</h4>
+	<h5>Smaller</h5>
+	<h6>Smaller</h6>
+        <p style="font-size:250%;">practice practice practice!
+	<br> practice
+	<br> practice
+	<br>practice!!</p>
+	<hr style='background-color:yellow;'>
+	<p style="background-color:green;">Never stop practicing!</p>
+	<p title="keep practicing">practice title</p>
+	<p style="color:red; font-family:verdana;">BLOOD RED MOON</p>II
+	<p style='color:purple; font-family:courier;'>MOMMMYYYY!!!!!</p>
+	<p><b>Bold</b></p>
+	<p style= "border:2px solid tomato;">this is a white border text </p>
+	<!--THIS COMMENTS ARE NOT SEEN-->
+	<pre>
+	this keeps 
+	the code
+	completly texed!
+	</pre>
+	<p style="padding:20px; border:2px solid gold;"><strong>Strong</strong></p>
+	<p><i>Italic</i></p>
+	<p><em>emphisize</em><p>
+	<p><big>Big</big></p>
+	<p><small>small</small></p>
+	<p><mark>Mark</mark></p>
+	<p><del>deleted</del></p>
+	<p><ins>inserted text</ins></p>
+	<p>this is <sub>subscripted</sub> text</p>
+	<p>and this is a <sup>superscriped</sup> text</p>
+	<p><q>this is a quoted text :D</q><p>
+	<p>this word is <abbr title=" Brandon Barber">BB</abbr> in the text</p>
+	<p>My adress is:<address>28 maple ave<br>
+			frendship New York <br>
+			14739 </address></p>
+	
+	<h3 style="background-color:rgb(255, 99, 71);">rgb(255, 99, 71)rgb=red,green,blue</h3>
+<h3 style="background-color:#ff6347;">#ff6347(hex or #rrggbb red,green,blue)</h3>
+<h3 style="background-color:hsl(9, 100%, 64%);">hsl(9, 100%, 64%)hsl=hue, saturation, lightness</h3>
+<h3><mark>theres also hsla(hue, saturation, lightness, alpha)</mark></h3>
+
+
+
+
+	<bdo dir ="rtl">this  <q>riderrevO lanoitceriD-iB 'ltr'</q> text is written backwards or right to left</bdo>
+	<p>i want you to <cite>SCREAMM!</cite> at this cite! </p>
+	<blockquote>
+		<p style="color:peach;">from<cite> https://71684.issacertifiedtrainer.com/"</cite></p>
+		Welcome to my Website!
+	
+		If you're motivated to get healthier and stronger, you've come to the right place.
+	As an ISSA-certified fitness professional, I can help you set realistic goals and transform your health and 	your life for the better. I can help you look and feel your best. And I can help you enjoy yourself along 	the way.
+	To get in touch with me, just click on "Contact Me" and send me a message or you can give me a call at (716) 	392-3606.
+
+	Thanks for visiting, and have a great day.
+	</blockquote>
+	<a title="my facebook page" href="https://www.facebook.com/">this is the 
+		my facebook link!</a>
+	<img src="hibana.png" alt=" hibana my wife" width="100" height ="100">    <!--width="104" height="142"-->
+   </body>
+</html>
